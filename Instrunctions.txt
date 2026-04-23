@@ -1,0 +1,13 @@
+ To run this projct click ctrl+`
+ next in the terminal:
+       to view the output in terminal type python main.python
+       to view the output in UI dashboard type python dashboard.py
+
+Test Cases:
+    3 
+    0
+    5
+    1
+    4
+    2
+    2
